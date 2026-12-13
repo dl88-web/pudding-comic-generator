@@ -1,0 +1,13 @@
+# Render 永久部署設定
+# 用法：把 comic-generator 推到 GitHub，Render 選 New Web Service -> 選這個 repo
+# 它會自動用 Dockerfile 部署，並給一個 https://xxx.onrender.com 公開網址
+services:
+  - type: web
+    name: pudding-comic-generator
+    env: docker
+    plan: free
+    envVars:
+      - key: PORT
+        value: 10000
+      - key: PUDDING_API_KEY
+        generateValue: true

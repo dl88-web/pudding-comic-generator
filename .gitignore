@@ -1,0 +1,7 @@
+.pudding_api_key
+api.log
+tunnel.log
+bin/
+__pycache__/
+comics/*.json
+public_url.txt
